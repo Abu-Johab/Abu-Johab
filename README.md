@@ -39,5 +39,5 @@ Feel free to reach out for research collaboration, academic discussions, or oppo
   <a href="https://www.researchgate.net/profile/Md-Johab"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/md-abu-johab-55a664380/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.kaggle.com/mdabujohab"><img src="https://img.shields.io/badge/Kaggle-Datasets_&_Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
-  <a href="mailto:abujohab.cse.pust@gmail.com"><img src="https://img.shields.io/badge/Email-abujohab.cse.pust@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=abujohab.cse.pust@gmail.com"><img src="https://img.shields.io/badge/Email-abujohab.cse.pust@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
